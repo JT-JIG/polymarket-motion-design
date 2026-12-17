@@ -47,19 +47,21 @@ Stereo RMS in linear full-scale units
 |2.50–3.83|0.286|0.286|
 |3.83–4.25|0.116|0.115|
 |4.25–4.45|0.106|0.106|
-|4.71–5.20|0.238|0.237|
+|4.71–5.20|0.166|0.166|
+|4.78–4.88|0.280|0.280|
 |5.20–5.75|0.082|0.082|
 |5.75–5.85|0.459|0.460|
 |6.00–6.10|0.057|0.057|
 |6.90–7.00|0.000|0.000|
 
-## V9 picture checks
+## Opening and level revision
 
 [Four selected frames](review/v9.png) · [Side by side](review/comparison.png) · [All shots](preview-contact-sheet.png) · [Starts and midpoints](motion-check.png)
 
 The Remotion preview uses 1920 × 1080 design coordinates, scaled to 1280 × 720. All 210 decoded frames have distinct hashes. The sequences cut directly with no overlapping intervals. The black ending cuts back to the light opening.
 
-- [Opening](review/splash.png) retains the v8 tighter phone crop and solid outer silhouette from icon-black.svg. The first pill frame is 12.
+- [Opening](review/splash.png) uses the unmodified icon-black.svg with its native proportions and cutouts. Its visible width starts at 90 design pixels. The 1150 px phone at (700,150) has a 1.09× camera crop to move its right edge beyond the frame and a 1.00–1.03 push. [Opening contact sheet](review/opening.png) shows all 12 splash frames and the cut to pills at frame 12 (0.400 s).
+- Comparing decoded YUV frame hashes against a50a0e5, all 198 frames from 12 to 209 are unchanged in preview.mp4. The mobile version is a standard H.264 High playback transcode.
 - The [draw-on](review/landing.png) lands at (919,549). The [profile](review/phone.png) uses the original JPEG at native proportions. The device begins at (780,90) with a width of 1020 and scales to 104%. The image continues below the frame.
 - [Construction](review/construction.png) uses filled Inter Bold glyphs with on-curve anchors and a 90 px blue mark.
 - The [gradient](review/gradient.png) uses a Three.js shader with a moving blue midpoint and screen-space dithering. The black silhouette grows from 100 to 103 px.
@@ -78,6 +80,8 @@ All three packages are installed under motion/node_modules. Versions are pinned 
 HyperFrames ran independently for the test. The preview uses Remotion and Three.js with FFmpeg for audio muxing.
 
 ## Audio and tail spectrum
+
+The hit at the 4.71 cue peaks over the 100 ms starting at 4.7843 s. Its decoded RMS changed from 0.412 to 0.280. The final hit remains at 0.460. Only the 4.740–4.990 s interval was gain-adjusted in the WAV. The decoded AAC matches the previous preview sample-for-sample outside 4.724–5.014 s, including the full ending.
 
 The single AAC stream correlates 0.99994 with the [solo WAV](../assets/audio/polymarket-beat.wav). The loudest rolling 100 ms starts at 5.7504 s. The maximum sample step across the seven-second boundary is 0.000150 full scale. [Mix and loudness measurements](SOUND-SOURCE.md)
 

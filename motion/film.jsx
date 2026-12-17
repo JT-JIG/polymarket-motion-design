@@ -78,7 +78,9 @@ function Mark({
 }
 function Phone({ profile, t, j }) {
   const e = ease(t),
-    w = profile ? 1020 : 1426,
+    // Crop the nominal 1150px body at the right edge with a local camera zoom.
+    crop = profile ? 1 : 1.09,
+    w = profile ? 1020 : 1150,
     x = profile ? 780 : 700,
     y = profile ? 90 : 150,
     r = profile ? 116 : 152;
@@ -89,8 +91,8 @@ function Phone({ profile, t, j }) {
       <div
         style={{
           ...abs(x, y, w, (w * 19.5) / 9),
-          transformOrigin: profile ? "50% 26%" : "28% 12%",
-          transform: "scale(" + z + ")",
+          transformOrigin: profile ? "50% 26%" : "0 0",
+          transform: "scale(" + z * crop + ")",
           borderRadius: r,
           background:
             "linear-gradient(118deg,#33383e 0%,#dedce2 3%,#746465 5%,#f7ece5 8%,#626a79 12%,#ededf2 17%,#534b50 22%,#ede5ed 29%,#897882 34%,#403940 39%,#acafb5 45%,#43464a 50%,#ccc 65%)",
@@ -131,11 +133,17 @@ function Phone({ profile, t, j }) {
           ) : (
             <div
               style={{
-                ...abs(85, 265 + 15 * (1 - ease(j / 5))),
+                ...abs(100 / crop - 15, (280 + 15 * (1 - ease(j / 5))) / crop - 15),
+                transformOrigin: "top left",
+                transform: "scale(" + 1 / crop + ")",
                 color: "black",
               }}
             >
-              <Mark x={45} y={54} w={90} solid color="black" />
+              {/* Fit the visible path, preserving the original square SVG and all cutouts. */}
+              <Img
+                src={staticFile("icon-black.svg")}
+                style={abs(-110.161 * 90 / 265.679, -96 * 90 / 265.679, 512 * 90 / 265.679, "auto")}
+              />
               <div
                 style={{
                   ...abs(-4, 119),

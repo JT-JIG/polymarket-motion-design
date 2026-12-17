@@ -58,7 +58,7 @@ print('wav corr',np.corrcoef(w.flatten(),a.flatten())[0,1])
 s=np.cumsum(np.mean(a.astype(float)**2,axis=1));l=4800;print('peak position',np.argmax(s[l:]-s[:-l])/48000)
 with open('out/sync-report.md','a') as o:
  print('\n## Tempo and levels\n\nThe beat clock interpolates linearly between these BPM values. Cut accents follow the supplied cue list.\n\n|Seconds|BPM|\n|---|---|\n|0–1|150 → 140|\n|1–2.50|140 → 125|\n|2.50–3.83|125 → 110|\n|3.83–5.20|110 → 95|\n|5.20–5.75|95 → 85|\n|5.75–7|Final impact and decay, no further pulse|\n\nStereo RMS in linear full-scale units\n\n|Window (s)|WAV|Decoded preview|\n|---|---:|---:|',file=o)
- for l,h in [(0,1),(1,2.5),(2.5,3.83),(3.83,4.25),(4.25,4.45),(4.71,5.2),(5.2,5.75),(5.75,5.85),(6,6.1),(6.9,7)]:
+ for l,h in [(0,1),(1,2.5),(2.5,3.83),(3.83,4.25),(4.25,4.45),(4.71,5.2),(4.7843,4.8843),(5.2,5.75),(5.75,5.85),(6,6.1),(6.9,7)]:
   print('|%.2f–%.2f|'% (l,h)+''.join('%.3f|'%np.sqrt(np.mean(q[round(l*48000):round(h*48000)]**2)) for q in (w,a)),file=o)
 from PIL import Image,ImageDraw,ImageFont
 from pathlib import Path
@@ -67,7 +67,7 @@ dest=Image.new('RGB',(1648,1088),'#0a101d')
 d=ImageDraw.Draw(dest)
 def font(size,w):
  f=ImageFont.truetype('motion/public/Inter.ttf',size);f.set_variation_by_axes([14,w]);return f
-d.text((25,19),'Polymarket   /   v9 preview',font=font(35,680),fill='white')
+d.text((25,19),'Polymarket   /   Opening revision',font=font(35,680),fill='white')
 d.text((1622,27),'REMOTION   +   THREE.JS      /      30 FPS',font=font(21,550),fill='#a7badc',anchor='rt')
 for i,(shot,title) in enumerate([('splash','00.000   /   Opening'),('phone','02.100   /   Profile'),('construction','03.333   /   Construction'),('gradient','04.500   /   Gradient')]):
  x=24+i%2*808;y=80+i//2*498
@@ -76,3 +76,12 @@ for i,(shot,title) in enumerate([('splash','00.000   /   Opening'),('phone','02.
 dest.save('out/review/v9.png')
 with open('out/sync-report.md','a') as o:
  o.write(Path('motion/checks.md').read_text())
+
+proof=Image.new('RGB',(4*394+10,4*254+10),'#10131B')
+d=ImageDraw.Draw(proof)
+for n in range(16):
+ x=10+394*(n%4)
+ y=10+254*(n//4)
+ proof.paste(pics[n],(x,y))
+ d.text((x,y+220),f'{n:02}    {n/30:.3f}s    '+('Splash' if n<12 else 'Pill row'),fill='white' if n<12 else '#8aabff',font=f)
+proof.save(root/'opening.png')
