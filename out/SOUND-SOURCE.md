@@ -1,9 +1,14 @@
-# Polymarket preview score
+# Original preview score
 
-Original composition in F minor with a 140 BPM swung eighth-note pulse. The plucked arpeggio uses F, A♭, C and E♭ over a detuned pad and a pitched sub kick. The supplied onset list sets the hat timing. The reference recording was never loaded into the synthesizer or mix.
+[Download the 24-bit stereo WAV](../assets/audio/polymarket-beat.wav) · [Tempo, RMS and sync tables](sync-report.md)
 
-The scratch, fill pop, phone thud and name-reveal whoosh were synthesized from seeded noise, oscillators, filters and envelopes. No vocals, third-party samples, or external recordings were used. No third-party sample licence is required.
+This F minor composition and its effects were synthesized for the Polymarket preview with Python, NumPy and SciPy. The only timing input from the reference was the supplied list of onset times. No recordings, samples, vocals, reference audio or earlier mixes went into this score. No third-party sample licence is required.
 
-Python, NumPy and SciPy generated the stereo signal. FFmpeg applied gain, oversampled peak limiting, edge ramps and AAC encoding. The master is assets/audio/polymarket-beat.wav, 48 kHz stereo PCM, 24 bit.
+A 120-to-45 Hz kick ducks the F–A♭–C pad. A sub bass, delayed plucked arpeggio, synthesized reverb, hats and low percussion follow a slowing clock. Subdivisions stretch as the tempo drops from 150 to 85 BPM. A scratch at 1.57 s, pop at 1.77 s and thud at 1.99 s accent the draw and phone. The riser resolves into the 5.75 s impact. A noise whoosh follows the reveal through 6.20 s. Only the decay continues after the hit.
 
-The WAV measures −13.97 LUFS integrated, −2.04 dBTP and 5.1 LU LRA. The preview measures −14.01 LUFS integrated, −2.05 dBTP and 5.0 LU LRA.
+FFmpeg muxed silent picture with the new 48 kHz stereo WAV as the sole audio input. Measurements use FFmpeg loudnorm on each delivered file.
+
+|File|Integrated LUFS|True peak dBTP|Range LU|
+|---|---:|---:|---:|
+|PCM WAV|−14.00|−2.29|4.60|
+|Decoded AAC in MP4|−13.97|−2.06|4.60|
