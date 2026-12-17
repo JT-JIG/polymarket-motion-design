@@ -1,0 +1,75 @@
+# Brief — "all roads lead to Polymarket" (7s brand loop)
+
+## What the reference does (verified frame by frame, Dec 17, 2026)
+@meowdesigner's 7.03s Hyperliquid film is a rapid logo-hero montage. The logo
+mark is the only constant; everything else flashes around it:
+
+- 0.0–3.5s: hard cuts every ~0.2–0.4s — phone splash, huge cropped wordmark
+  type on near-black, pill row (BUILD / TRADE / logo+wordmark / TECH), logo
+  construction crosshair on white, mint category list, app-icon trio on a
+  teal gradient, a social profile card, a chat input pill. Motifs repeat.
+- ~3.5s: city skyline at dusk, logo glowing as a beacon on the tallest tower.
+- 4.0–5.3s: pace eases — logo alone on gradient, phone splash again, app-icon
+  spec card on white.
+- 5.5–6.2s: category list holds (Perps / Spot / Vaults / Staking / LOGO /
+  HyperEVM / HyperCore / Order book / Finance) — the logo replaces one line.
+- 6.25–7.03s: black frame, small white logo glowing centre-left. Clean loop point.
+- Palette: mint/teal gradients, near-black, white. Huge negative space.
+  Type is either tiny and precise or enormous and cropped. Audio ~-14.9 LUFS.
+
+## Polymarket mapping (same structure, our truth)
+Concept: every question, every category, every road leads to one market.
+On-screen copy lock — nothing else appears:
+- "Trade on anything."
+- Pill row: PREDICT / TRADE / Polymarket wordmark / MARKETS
+- Probability motif: YES 65¢ / NO 35¢ (sums to $1.00 — price is probability)
+- Category list: Politics / Sports / Crypto / Culture / LOGO / Finance /
+  Economics / Weather / World
+- End: white Polymarket mark glowing on black. No tagline card, no URL.
+
+Brand lock: Poly Blue #2E5CFF, black, white. Inter. Official logos from
+`assets/` only (icon-blue.svg app tile, logo-black/white/blue wordmarks).
+Never redraw, recolour outside black/white/Poly Blue, or stretch the mark.
+
+## Beat map (7.0s, 1920×1080, 30fps, seamless loop)
+Rapid montage — hard cuts on the beat, logo mark present in every shot:
+1. 0.00 Phone splash: white phone edge-cropped right, Polymarket mark + "Trade on anything." small and precise.
+2. 0.25 Huge cropped type on near-black: "POLY" top, "market" bottom, blue mark glowing centre.
+3. 0.50 Pill row on white: PREDICT / TRADE (Poly Blue) / logo+Polymarket / MARKETS, sliding left.
+4. 0.75 Logo construction: white, hairline crosshair + grid ticks, black mark centre, tiny spec labels.
+5. 1.00 Category list on Poly Blue (white type), logo replacing the middle line.
+6. 1.25 App-icon trio on blue gradient: chart icon / % icon / Polymarket app tile, in a frosted pill.
+7. 1.50 Probability card: "YES 65¢" blue pill vs "NO 35¢" grey pill, one clean market question above in Inter. Question lock: "Will it happen?" — generic, no real event, no real odds claim.
+8. 1.75 Construction crosshair again (motif repeat, mark slightly larger).
+9. 2.00 Huge cropped type again, mark white this time.
+10. 2.25 Chat/search pill on white: mark + "Ask anything…" typing cursor.
+11. 2.50 Pill row repeat, faster slide.
+12. 2.75 Category list repeat, highlight line moves.
+13. 3.00 App-icon trio repeat.
+14. 3.25 Probability card repeat, YES ticks 64¢ → 65¢ (NO 36¢ → 35¢, still sums to $1).
+15. 3.50 City skyline at dusk, blue-graded, white Polymarket mark glowing as beacon on the tallest tower. Generic skyline, not the reference image.
+16. 4.00 Mark alone centred on Poly Blue gradient, slow scale breathe. Pace eases.
+17. 4.50 Phone splash again, fuller frame.
+18. 5.00 App-icon spec card: blue tile centre-right, hairline measurements, tiny labels ("Poly Blue #2E5CFF", "Inter").
+19. 5.50 Category list hold on Poly Blue, lines fade in sequence, logo line pulses once.
+20. 6.25 Black. Small white mark glowing centre-left, soft bloom, holds to 7.00. Loop back to beat 1.
+
+## Motion rules
+- Hard cuts only in the montage; no fades, no slides between scenes.
+- The mark never distorts, never spins, never bounces. It is placed, scaled, lit.
+- Negative space is the design: most frames are 80% empty. Resist filling them.
+- Type: Inter only. Tiny-and-precise or huge-and-cropped, nothing in between.
+- One blue: #2E5CFF. Gradients go blue → deep navy/black or blue → white, never teal/mint.
+- No ghosting, no double exposure, no leftover scene under a cut.
+
+## Sound (original, do not copy the reference track)
+- Minimal electronic pulse, cuts land on ticks; soft whoosh only on the city
+  reveal (3.50) and list hold (5.50); single low thud + bloom on the end mark.
+- -14 LUFS integrated, true peak ≤ -1 dBTP. Song/SFX source + licence recorded in `out/`.
+
+## Gates
+1. Proof: beats 1–8 (0–2s) + beat 20 end hold at 1920×1080. JT approves the
+   montage rhythm and mark treatment before the full build.
+2. Full 7s assembly, mobile preview first, JT approves, then final render.
+3. Push to `out/` with commit link or attach mp4 directly. State source
+   resolution honestly; an upscale is labelled an upscale.
