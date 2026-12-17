@@ -175,3 +175,18 @@ Repeats match reference positions exactly — no identical filler repeats, no
 extra scenes/holds. HARD CUTS, no crossfade ghosting. Dither gradients.
 Deliver preview + side-by-side contact sheet vs reference at same timestamps,
 then STOP for JT approval. No final render.
+
+## X profile asset (Dec 17, 2026)
+JT supplied the Polymarket X page. Cleaned crop `assets/app-stills/17-x-profile.jpg`
+(avatar/name/@Polymarket/bio/links/joined/stats; status bar, banner buttons,
+followed-by, nav and compose button cropped out; raw screenshot not in repo).
+Beat 2.50 phone shows THIS X profile huge/cropped like the reference phone
+shows the Hyperliquid X profile — supersedes 01-markets-home for that beat.
+
+## Building asset (Dec 17, 2026)
+JT supplied the building image for the 3.75 scene: blue-lit arch tower at
+night (arch echoes the Polymarket mark). Cleaned crop `assets/building.jpg`
+(screenshot chrome/status/search cropped out; raw screenshot not in repo;
+source photo credit/copyright unknown — JT supplied it). Beat 3.75 uses THIS
+image full-frame, blue-graded, small white mark at the arch apex/top centre
+like the reference beacon — no cartoon skyline, no floating mark.
