@@ -16,6 +16,7 @@ for n in range(210):
  im=Image.frombytes('RGB',(1280,720),p.stdout.read(2764800))
  pics.append(im.resize((384,216),1))
  key={209:'ending',126:'map',40:'ticker',31:'checklist',0:'splash',36:'combos',155:'spec',63:'phone',100:'construction',135:'gradient',59:'landing'}
+ if n==0:im.save("out/frame_0.00.png")
  if n in key:im.save(root/(key[n]+'.png'))
 assert p.wait()==0
 

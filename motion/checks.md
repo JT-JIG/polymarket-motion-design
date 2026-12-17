@@ -5,8 +5,8 @@
 
 The Remotion preview uses 1920 × 1080 design coordinates, scaled to 1280 × 720. All 210 decoded frames have distinct hashes. The sequences cut directly with no overlapping intervals. The black ending cuts back to the light opening.
 
-- [Opening](review/splash.png) uses the unmodified icon-black.svg with its native proportions and cutouts. Its visible width starts at 90 design pixels. The 1150 px phone at (700,150) has a 1.09× camera crop to move its right edge beyond the frame and a 1.00–1.03 push. [Opening contact sheet](review/opening.png) shows all 12 splash frames and the cut to pills at frame 12 (0.400 s).
-- Comparing decoded YUV frame hashes against a50a0e5, all 198 frames from 12 to 209 are unchanged in preview.mp4. The mobile version is a standard H.264 High playback transcode.
+- [Opening](review/splash.png) uses a solid black fill on the outer contour of icon-black.svg at native proportions. The standalone Opening composition has no pill layer or loop crossfade. [Frame zero](frame_0.00.png) was decoded directly from the MP4. Its visible width starts at 90 design pixels. The 1150 px phone at (700,150) has a 1.09× camera crop to move its right edge beyond the frame and a 1.00–1.03 push. [Opening contact sheet](review/opening.png) shows all 12 splash frames and the cut to pills at frame 12 (0.400 s).
+- Comparing decoded YUV frame hashes against 742586d, all 198 frames from 12 to 209 are unchanged in each preview. The AAC stream hashes are identical to the previous version.
 - The [draw-on](review/landing.png) lands at (919,549). The [profile](review/phone.png) uses the original JPEG at native proportions. The device begins at (780,90) with a width of 1020 and scales to 104%. The image continues below the frame.
 - [Construction](review/construction.png) uses filled Inter Bold glyphs with on-curve anchors and a 90 px blue mark.
 - The [gradient](review/gradient.png) uses a Three.js shader with a moving blue midpoint and screen-space dithering. The black silhouette grows from 100 to 103 px.

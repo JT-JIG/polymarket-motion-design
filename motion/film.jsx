@@ -139,11 +139,8 @@ function Phone({ profile, t, j }) {
                 color: "black",
               }}
             >
-              {/* Fit the visible path, preserving the original square SVG and all cutouts. */}
-              <Img
-                src={staticFile("icon-black.svg")}
-                style={abs(-110.161 * 90 / 265.679, -96 * 90 / 265.679, 512 * 90 / 265.679, "auto")}
-              />
+              {/* Fill only the outer contour of assets/icon-black.svg. */}
+              <Mark x={45} y={54} w={90} solid color="black" />
               <div
                 style={{
                   ...abs(-4, 119),
@@ -861,13 +858,24 @@ const shots =
   "Splash Pills Words Checklist Combos Ticker Trio Draw Profile Chat Probability Construction Tower Map Gradient Spec List Lockup".split(
     " ",
   );
+// This composition contains only the phone and background, even at the loop seam.
+function Opening() {
+  const j = useCurrentFrame();
+  return (
+    <Fill bg="white" style={{ fontFamily: "Inter", fontWeight: 500, color: ink }}>
+      <Phone profile={false} t={j / (cuts[1] - 1)} j={j} />
+    </Fill>
+  );
+}
+
 function Film() {
+  if (useCurrentFrame() < cuts[1]) return <Opening />;
   return (
     <Fill
       bg="black"
       style={{ fontFamily: "Inter", fontWeight: 500, color: ink }}
     >
-      {shots.map((name, i) => (
+      {shots.map((name, i) => i > 0 && (
         <Sequence
           key={name}
           name={name}
@@ -881,6 +889,9 @@ function Film() {
   );
 }
 registerRoot(() => (
+  <>
+  <Composition id="Opening" component={Opening} durationInFrames={12}
+    fps={30} width={1920} height={1080} />
   <Composition
     id="Poly"
     component={Film}
@@ -889,4 +900,5 @@ registerRoot(() => (
     width={1920}
     height={1080}
   />
+  </>
 ));
