@@ -120,3 +120,12 @@ chart crops. Do NOT hero the "Verify your identity" card in `15`/`16` — crop
 to chart + TRADE ON EVERYTHING banner. Real market titles/percentages in these
 clips are captured UI, not claims — keep them as texture, never as the locked
 YES 65¢/NO 35¢ probability motif.
+
+## CORRECTION — true reference beat map (Dec 17, 2026, frame-verified)
+Earlier breakdown/beat map in this file was wrong (invented phone-splash
+opening, pill row, probability card; wrong order). The CORRECTION section in
+ASTRA-START-HERE.md governs: mark-on-gradient → crosshair → black word row →
+white grid → blue list → white grid → list → icon trio → black word row →
+phone (first at 2.25) → crosshair → huge cropped type (3.00) → chat pill →
+skyline → mark gradient → phone splash (4.50) → icon spec → list hold →
+black glowing mark. Small precise elements, huge negative space.
