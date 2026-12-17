@@ -74,3 +74,10 @@ in the repo — do not ask for it. Phone beats must play `01-markets-home` /
 `02-btc-up-or-down` LARGE and readable inside the phone frame. Probability
 beats use `02` Up/Down or the chart+Buy Yes/No crop from `08` (never hero that
 market's title/photo). App-icon beats use `assets/icon-blue.svg`.
+
+Desktop material also added Dec 17, 2026: cleaned clips/stills `09`–`16`
+(Live, Crypto, Commodities, Politics, Weather, Culture, market chart, GPU
+chart) from JT's laptop recording — browser chrome cropped, account avatar
+masked, raw recording not in repo (see BRIEF.md index). Use desktop pages for
+category/product-surface beats and `15`/`16` chart crops for chart beats;
+never hero the "Verify your identity" card.
