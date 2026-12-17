@@ -129,3 +129,13 @@ white grid → blue list → white grid → list → icon trio → black word ro
 phone (first at 2.25) → crosshair → huge cropped type (3.00) → chat pill →
 skyline → mark gradient → phone splash (4.50) → icon spec → list hold →
 black glowing mark. Small precise elements, huge negative space.
+
+## CORRECTION 2 (Dec 17, 2026 — governs over CORRECTION 1)
+Exact quarter-second sequence: phone splash 0.00 → huge filled type 0.25 →
+pill row 0.50 → grid 0.75 → light category list 1.00 → crosshair 1.25 →
+list 1.50 → icon trio 1.75 → black word row 2.00 → pill row 2.25 → huge
+phone markets 2.50 → crosshair 2.75 → huge type 3.00 → chat pill 3.25–3.50 →
+photographic aerial skyline 3.75 → gradient mark 4.00–4.25 → phone splash
+4.50 → icon spec 4.75–5.00 → list hold 5.25–5.75 → black small glowing mark
+6.00–7.00. Rich gradients, light list, small logo, huge cropped phone,
+photographic building, hard cuts. Full spec: ASTRA-START-HERE.md CORRECTION 2.
