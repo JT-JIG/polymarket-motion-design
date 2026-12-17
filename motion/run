@@ -1,0 +1,4 @@
+#!/bin/bash
+set -e
+export PATH="$PWD/node_modules/.bin:$PATH"
+remotion render "$1" "$2" "$3" --browser-executable="${CHROME:-/usr/bin/chromium}" --gl=swangle --concurrency=3 --image-format=png --crf=12 --overwrite "${@:4}"

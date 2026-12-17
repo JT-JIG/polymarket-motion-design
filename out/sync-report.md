@@ -1,15 +1,15 @@
 # Preview QA
 
-The splash starts at 0.000 s. Frame numbers start at zero. The splash settle, checklist ticks, blue fill, number roll and spec labels are five internal accents. The other 15 cues are scene changes, giving 16 distinct compositions. Every listed cue was checked against the encoded keyframes. Maximum deviation is half a frame.
+The splash starts at 0.000 s. Frame numbers start at zero. Splash settle, avatar fill and number roll are internal accents. The other 17 cues change scenes. The table shows Remotion timing. Maximum deviation is half a frame.
 
 |Scene or accent|Target (s)|Frame|Actual (s)|Error (frames)|
 |---|---:|---:|---:|---:|
 |Splash settle|0.17|5|0.167|-0.10|
 |Pill row|0.39|12|0.400|+0.30|
 |Word row|0.58|17|0.567|-0.40|
-|Category list|0.80|24|0.800|+0.00|
-|Checklist|1.06|32|1.067|+0.20|
-|Check accents|1.22|37|1.233|+0.40|
+|Checklist|0.80|24|0.800|+0.00|
+|Combos|1.06|32|1.067|+0.20|
+|Ticker|1.22|37|1.233|+0.40|
 |Icon trio|1.39|42|1.400|+0.30|
 |Draw-on|1.57|47|1.567|-0.10|
 |Blue fill|1.77|53|1.767|-0.10|
@@ -17,12 +17,12 @@ The splash starts at 0.000 s. Frame numbers start at zero. The splash settle, ch
 |Chat|2.23|67|2.233|+0.10|
 |Probability|2.50|75|2.500|+0.00|
 |Number roll|2.79|84|2.800|+0.30|
-|Tower|3.11|93|3.100|-0.30|
-|Construction spec|3.45|104|3.467|+0.50|
-|Spec labels|3.83|115|3.833|+0.10|
-|Combos fan|4.25|128|4.267|+0.50|
-|World markets|4.71|141|4.700|-0.30|
-|Ticker|5.20|156|5.200|+0.00|
+|Construction|3.11|93|3.100|-0.30|
+|Tower|3.45|104|3.467|+0.50|
+|Map|3.83|115|3.833|+0.10|
+|Gradient|4.25|128|4.267|+0.50|
+|Spec|4.71|141|4.700|-0.30|
+|Category list|5.20|156|5.200|+0.00|
 |End lockup|5.75|173|5.767|+0.50|
 
 ## Tempo and levels
@@ -53,18 +53,29 @@ Stereo RMS in linear full-scale units
 |6.00–6.10|0.057|0.057|
 |6.90–7.00|0.000|0.000|
 
-## Picture checks
+## V9 picture checks
 
-The preview runs 7.000 s at 30 fps with 210 H.264 frames at 1280 × 720. Design coordinates refer to 1920 × 1080.
+[Four selected frames](review/v9.png) · [Side by side](review/comparison.png) · [All shots](preview-contact-sheet.png) · [Starts and midpoints](motion-check.png)
 
-- [Contact sheet](preview-contact-sheet.png) labels show scene start times. The images show the compositions late in each scene. [Motion checks](motion-check.png) pair each start with its midpoint. All 16 pairs differ.
-- [Overlap checks](review/ghost-check.png) show 0.0, 1.1, 2.1, 4.3, 5.3 s and the last frame in reading order. No second scene is visible. Every decoded frame was compared with its individual source render. The largest frame mean absolute RGB error was 2.04 levels out of 255.
-- [Reference comparison](review/comparison.png) pairs corresponding phone, spec and checklist shots by composition. The retimed preview has different timestamps.
-- The profile uses the upper-left corner crop at (620, 180) with a 1400 px device width. [Profile](review/phone.png) uses 18-x-profile-full.jpg at its original aspect ratio under the status and island. The right and bottom edges extend past frame.
-- [Opening frame](review/splash.png) starts at (700, 150). A 1150 px phone would end 70 px inside the frame. A 1.24× crop gives an effective width of 1426 px so the right bezel and status icons stay out of shot. The push then scales from 1.00 to 1.03. The solid silhouette fills the interior cutouts of icon-black.svg. The splash occupies frames 0–11, replacing the early type shot. The pill row starts on frame 12.
-- [Spec](review/spec.png) · [Checklist](review/checklist.png) · [Combos](review/combos.png) · [Map](review/map.png) · [Ticker](review/ticker.png). The fan uses the central matchup and two outcome crops from 07-combos-live.jpg.
-- [Reveal](review/name-reveal.png) starts on frame 173. A single horizontal mask opens over the official logo-white.svg for 450 ms. The 620 px SVG is centered at (960, 540) with nominal bounds (650, 482.83) to (1270, 597.17). The [last frame](review/ending.png) has a white-pixel box from (433, 323) to (847, 397), upper bounds exclusive, centered at (640, 360) in the preview. The threshold requires all three channels above 128 to exclude the glow.
-- The loop cuts directly from the black lockup to the light splash. The change in brightness is visible. There is no transition frame or extra hold.
+The Remotion preview uses 1920 × 1080 design coordinates, scaled to 1280 × 720. All 210 decoded frames have distinct hashes. The sequences cut directly with no overlapping intervals. The black ending cuts back to the light opening.
+
+- [Opening](review/splash.png) retains the v8 tighter phone crop and solid outer silhouette from icon-black.svg. The first pill frame is 12.
+- The [draw-on](review/landing.png) lands at (919,549). The [profile](review/phone.png) uses the original JPEG at native proportions. The device begins at (780,90) with a width of 1020 and scales to 104%. The image continues below the frame.
+- [Construction](review/construction.png) uses filled Inter Bold glyphs with on-curve anchors and a 90 px blue mark.
+- The [gradient](review/gradient.png) uses a Three.js shader with a moving blue midpoint and screen-space dithering. The black silhouette grows from 100 to 103 px.
+- [Ending](review/name-reveal.png) uses a single masked 620 px official white SVG centered at (960,540). The last decoded white-pixel box is (433,323) to (846,397) with exclusive upper bounds, thresholding all channels above 128.
+
+## Installed packages and proof clips
+
+All three packages are installed under motion/node_modules. Versions are pinned in motion/package-lock.json. Each H.264 test is 640 × 360 at 30 fps. Frame counts were measured by FFprobe and distinct frames by decoding to frame hashes.
+
+|Package|Version|Proof|Frames|Distinct|
+|---|---|---|---:|---:|
+|remotion and @remotion/cli|4.0.550|[Bouncing ball, 2 s](tests/remotion.mp4)|60|60|
+|three|0.187.0|[WebGL shader captured with Remotion, 1 s](tests/three.mp4)|30|30|
+|hyperframes|0.10.46|[HTML and GSAP wipe, 1.2 s](tests/hyperframes.mp4)|36|35|
+
+HyperFrames ran independently for the test. The preview uses Remotion and Three.js with FFmpeg for audio muxing.
 
 ## Audio and tail spectrum
 

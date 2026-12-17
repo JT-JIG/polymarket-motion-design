@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+  <head>
+    <style>
+      * {
+        margin: 0;
+      }
+      main {
+        background: #e5edff;
+        position: relative;
+        overflow: hidden;
+        width: 640px;
+        height: 360px;
+      }
+      b {
+        position: absolute;
+        top: 150px;
+        left: 126px;
+        font: 800 52px Arial;
+        letter-spacing: -2px;
+      }
+      i {
+        position: absolute;
+        inset: 0;
+        background: #2e5cff;
+      }
+    </style>
+    <script src="gsap.min.js"></script>
+  </head>
+  <body>
+    <main
+      id="proof"
+      data-composition-id="proof"
+      data-start="0"
+      data-duration="1.2"
+      data-width="640"
+      data-height="360"
+    >
+      <b>HYPERFRAMES</b><i></i>
+    </main>
+    <script>
+      window.__timelines = {
+        proof: gsap
+          .timeline({ paused: true })
+          .to("i", { x: 640, duration: 1.2, ease: "power3.out" })
+          .from("b", { y: 60, duration: 1.2, ease: "power3.out" }, 0),
+      };
+    </script>
+  </body>
+</html>
