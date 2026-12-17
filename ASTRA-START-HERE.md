@@ -81,3 +81,42 @@ chart) from JT's laptop recording — browser chrome cropped, account avatar
 masked, raw recording not in repo (see BRIEF.md index). Use desktop pages for
 category/product-surface beats and `15`/`16` chart crops for chart beats;
 never hero the "Verify your identity" card.
+
+## Detail addendum (Dec 17, 2026 — resolves conflicts, governs over earlier lines)
+1. COPY HIERARCHY: the copy lock governs all DESIGNED type. Text inside the
+   captured app/desktop clips is texture only — keep it small or cropped, never
+   hero a real market title, percentage, username, or the Verify card. The
+   category list is LOCKED as written (Politics/Sports/Crypto/Culture/[LOGO]/
+   Finance/Economics/Weather/World) — do not swap in Predict/Perps/Combos.
+2. MATERIAL PER BEAT (exact): 0.00 phone splash is DESIGNED (mark + "Trade on
+   anything." on the phone screen, clean). 1.50 probability card is designed
+   YES 65¢/NO 35¢. 3.25 probability tick may sit over a cropped chart texture
+   from `15` (chart lines only, no titles/banner). 4.50 phone plays
+   `01-markets-home` large inside the phone. 4.75 desktop flash:
+   `10-desktop-crypto` full-frame in a minimal browser frame (no chrome text).
+   5.50 list hold: small desktop inset bottom-right cycling `12` Politics →
+   `13` Weather → `14` Culture as those lines highlight. All other beats are
+   designed type/mark only. Desktop clips 09/11/16 are spare texture, use only
+   if a beat needs it — never force all material in.
+3. SPECS: safe margin 96px. Tiny type 28–36px Inter Medium, tracking +2%.
+   Huge cropped type ≥700px Inter ExtraBold, bleeding off-frame. Pills 96px
+   tall, radius 48px, 36px type. Category list 64px type / 88px line-height,
+   left-aligned at x=240. Phone frame 520px wide, radius 64px, 3px white
+   border on dark / 3px black on white. Mark glow: Poly Blue outer glow,
+   ~40px blur, never a drop shadow. Gradients: #2E5CFF → #0A1E6E → #000000,
+   or #2E5CFF → #FFFFFF. Icon trio: minimal white line icons (chart, %)
+   flanking the official app tile — drawn icons, not other brands' logos.
+   Skyline (3.50): generic dusk skyline, no landmarks, no signs/text,
+   blue-graded; white mark as beacon on tallest tower.
+4. MOTION: hard cuts between beats, no transitions. Internal moves only:
+   pill slide ease-out 180ms; list lines fade/slide 120ms stagger; mark
+   breathe scale 1.00→1.04 over beat 16; logo-line pulse once at 5.50
+   (scale 1.00→1.06→1.00, 300ms). Nothing spins, bounces, or distorts.
+5. PROOF FILE (Gate 1): exactly 2.75s = beats 1–8 (0.00–2.00) then the end
+   hold (0.75s) hard-cut after. 1920×1080/30fps with sound. Also push
+   `out/proof-contact-sheet.png` (one frame per beat) and state in your reply:
+   source resolution, loudness/true peak, and that the loop seam was checked.
+6. QA BEFORE PUSHING: spelling of every designed word; YES+NO sums to $1.00;
+   no teal/mint/purple; no avatar, Verify card, ChatGPT, browser chrome, or
+   taskbar in any frame; no ghosting/double exposure; mark undistorted and
+   official; first/last frames loop cleanly. Report any check you could not do.
