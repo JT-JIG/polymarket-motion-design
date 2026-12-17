@@ -15,7 +15,7 @@ for the reference breakdown, beat map and locked copy/figures.
 - `BRIEF.md` — reference breakdown, Polymarket mapping, storyboard beats, locks
 - `references/` — reference video (motion reference ONLY), contact sheets, thumbnail, source credit
 - `assets/` — official Polymarket logo pack (SVG + PNG, black/blue/white, icon + wordmark)
-- `assets/app-clips/` + `assets/app-stills/` — cleaned clips/stills from JT's app recording (raw recording not in repo; status/browser chrome cropped, logged-out, no personal data)
+- `assets/app-clips/` + `assets/app-stills/` — cleaned clips/stills 01–08 from JT's phone app recording + 09–16 from his laptop desktop recording (raw recordings not in repo; status/browser chrome cropped, account avatar masked, no personal data)
 - `out/` — Astra pushes proofs and the final here
 
 ## Brand lock
