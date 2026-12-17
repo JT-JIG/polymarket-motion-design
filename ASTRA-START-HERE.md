@@ -143,3 +143,35 @@ NO pill row. NO probability card in the montage (YES/NO only inside captured
 app UI texture). NO phone before 2.25. Elements are SMALL and precise with
 huge negative space, exactly like the reference — do not scale up.
 Gate 1 redo: 0.00–2.00 above + 0.75s end hold = 2.75s proof + contact sheet.
+
+## CORRECTION 2 — EXACT reference sequence (Dec 17, 2026, governs over CORRECTION 1)
+JT re-sent the reference. Sampling at exact quarter-seconds shows the true
+sequence. CORRECTION 1 was still wrong (shifted, omitted opening scenes).
+THIS governs. Match composition, scale, position, background and timing
+frame-by-frame; swap only brand/content to Polymarket:
+0.00 PHONE SPLASH huge, cropped right/bottom on light grey, mark + stacked
+wordmark upper-left inside phone · 0.25 HUGE cropped filled dark-grey type
+POLY/market on near-black, small blue mark centre, selection-handle detail ·
+0.50 PILL ROW on light grey: PREDICT · TRADE (blue) · [mark] Polymarket
+serif-italic mix · MARKETS, cropped right · 0.75 white hairline grid, small
+black mark centre-right · 1.00 CATEGORY LIST on LIGHT blue/mint-tinted bg,
+dark text, locked list, mark replacing middle line, tiny 2026 top-left ·
+1.25 white crosshair, small black mark, tiny checklist labels above ·
+1.50 category list repeat (same light treatment) · 1.75 ICON TRIO large in
+frosted pill on rich blue gradient, pill toward left · 2.00 BLACK tiny
+lowercase word row, mark centre · 2.25 PILL ROW repeat · 2.50 PHONE huge
+centre-right cropped bottom on black, 01-markets-home large readable ·
+2.75 white crosshair repeat · 3.00 huge cropped filled type repeat ·
+3.25–3.50 chat pill "Ask anything…" on light grey, pill cropped right ·
+3.75 PHOTOGRAPHIC aerial dusk skyline, hero tower centre, small white mark
+ON tower · 4.00–4.25 mark alone small on rich blue→white gradient ·
+4.50 phone splash repeat huge cropped · 4.75–5.00 app-icon spec card on
+light grey, blue tile + tiny labels · 5.25–5.75 category list hold light bg ·
+6.00–7.00 black, SMALL white glowing mark centre-left, hold, loop.
+DESIGN RULES: rich gradients, never flat solid blue fills. List is LIGHT bg
+dark text. Logo SMALL throughout (~100px wide at 1080p incl. end). Phone
+HUGE and cropped, never small floating. Skyline photographic, never cartoon.
+Repeats match reference positions exactly — no identical filler repeats, no
+extra scenes/holds. HARD CUTS, no crossfade ghosting. Dither gradients.
+Deliver preview + side-by-side contact sheet vs reference at same timestamps,
+then STOP for JT approval. No final render.
