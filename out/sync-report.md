@@ -1,26 +1,36 @@
-# Round 3 sync check
+# Preview QA
 
-Frames are zero-based at 30 fps. The opening splash starts at frame 0. The list pulse at 5.20 is an internal accent. Tick measurements use the first high-frequency attack in the decoded AAC within 20 ms of each target.
+The splash starts at 0.000 s. Frame numbers start at zero. Blue fill and number roll are internal accents, giving 19 distinct compositions. Every listed cue was checked against the encoded keyframes. Maximum deviation is half a frame.
 
-|Scene or accent|Target (s)|Tick (s)|Frame|Picture (s)|Error (ms)|
-|---|---:|---:|---:|---:|---:|
-|Filled type|0.17|0.170|5|0.167|-3.3|
-|Pill row|0.39|0.390|12|0.400|+10.0|
-|Grid|0.58|0.580|17|0.567|-13.3|
-|List|0.80|0.800|24|0.800|+0.0|
-|Crosshair|1.06|1.060|32|1.067|+6.7|
-|List reverse|1.22|1.220|37|1.233|+13.3|
-|Icon trio|1.39|1.390|42|1.400|+10.0|
-|Word row|1.57|1.568|47|1.567|-3.3|
-|Pills reverse|1.77|1.770|53|1.767|-3.3|
-|X profile|1.99|1.990|60|2.000|+10.0|
-|Crosshair|2.23|2.229|67|2.233|+3.3|
-|Filled type|2.50|2.500|75|2.500|+0.0|
-|Chat|2.79|2.790|84|2.800|+10.0|
-|Tower|3.11|3.110|93|3.100|-10.0|
-|Gradient|3.45|3.450|104|3.467|+16.7|
-|Splash|3.83|3.830|115|3.833|+3.3|
-|Spec card|4.25|4.250|128|4.267|+16.7|
-|List hold|4.71|4.710|141|4.700|-10.0|
-|Mark pulse|5.20|5.200|156|5.200|+0.0|
-|Black end mark|5.75|5.750|173|5.767|+16.7|
+|Scene or accent|Target (s)|Frame|Actual (s)|Error (frames)|
+|---|---:|---:|---:|---:|
+|Filled type|0.17|5|0.167|-0.10|
+|Pill row|0.39|12|0.400|+0.30|
+|Construction|0.58|17|0.567|-0.40|
+|Category list|0.80|24|0.800|+0.00|
+|Word row|1.06|32|1.067|+0.20|
+|Leaderboard|1.22|37|1.233|+0.40|
+|Icon trio|1.39|42|1.400|+0.30|
+|Draw-on|1.57|47|1.567|-0.10|
+|Blue fill|1.77|53|1.767|-0.10|
+|X profile|1.99|60|2.000|+0.30|
+|Chat|2.23|67|2.233|+0.10|
+|Probability|2.50|75|2.500|+0.00|
+|Number roll|2.79|84|2.800|+0.30|
+|Tower|3.11|93|3.100|-0.30|
+|App icon grid|3.45|104|3.467|+0.50|
+|Spec card|3.83|115|3.833|+0.10|
+|Combos fan|4.25|128|4.267|+0.50|
+|World markets|4.71|141|4.700|-0.30|
+|Ticker|5.20|156|5.200|+0.00|
+|End lockup|5.75|173|5.767|+0.50|
+
+## Picture and audio checks
+
+The 1280×720 preview contains 210 frames at 30 fps, exactly 7.00 seconds. The design canvas is 1920×1080. The locked mark and name have bounds [645, 474, 1275, 606) and center (960, 540). Measured on the decoded last frame with all RGB channels above 128, the bounds excluding glow are [430, 316, 850, 404) and center (640, 360). The name is revealed through a mask. No motto appears in the ending.
+
+Each frame belongs to a single composition. All 210 decoded frames were compared to the single-scene renders. No double exposures were found. The four frames in review/ghost-check.png are 0.0, 1.1, 2.1 and 5.3 seconds. The desktop and verification card are absent. The ticker uses the supplied copy and fixed example prices, with no network feed.
+
+The profile retains 18-x-profile-full.jpg as supplied, scaled and scrolled within the phone. The prior tower, map, draw-on and profile shots use the previous source frames. The single complete matchup in 07-combos-live.jpg fills the center card. The side cards show its two team and price crops. The 1.06 and 2.23 cues carry the word row and chat respectively, making room for the locked draw-on and X profile.
+
+The new original stereo beat measures −14.01 LUFS, −2.05 dBTP and 5.0 LU LRA in the MP4. No reference audio is present. The final bass hit starts at 5.750 seconds. The video cuts from the held lockup back to the opening splash, with the soundtrack decaying to the seam. Decoded boundary sample difference is below 0.006 full scale.
