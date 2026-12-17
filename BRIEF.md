@@ -73,3 +73,25 @@ Rapid montage — hard cuts on the beat, logo mark present in every shot:
 2. Full 7s assembly, mobile preview first, JT approves, then final render.
 3. Push to `out/` with commit link or attach mp4 directly. State source
    resolution honestly; an upscale is labelled an upscale.
+
+## App recording material (supplied by JT, Dec 17, 2026)
+Raw recording: 111.7s, 720×1560, logged-out Polymarket mobile web. Raw file is
+NOT in this repo. Cleaned clips/stills in `assets/app-clips/` + `assets/app-stills/`
+(crop 720×1270 from y=110: status bar, Dynamic Island and browser bar removed;
+app nav kept; no account, balance, wallet or personal data visible).
+
+- `01-markets-home` — All markets, Yes/No cards, 2028 Election tab
+- `02-btc-up-or-down` — BTC Up or Down 5m countdown, Price To Beat, Up/Down
+- `03-perps-discover` — Perps: "Trade stocks, crypto, indices, and commodities 24/7"
+- `04-leaderboard` — Biggest monthly wins, Top traders P&L
+- `05-competitions` — Pre-IPO Trading Competition, $50K prize pool
+- `06-all-assets` — GOLD/NVDA/US100/AMZN/SOL sparklines list
+- `07-combos-live` — NFL Combos, SF 85¢ / LAC 16¢
+- `08-market-chart-yes-no` — probability chart + Buy Yes / Buy No buttons.
+  Crop to chart+buttons in the film; do NOT hero that market's title/photo.
+
+Use in beats: phone beats (0.00, 4.50) play `01`/`02` large and readable inside
+the phone, not as tiny inserts. Probability beats (1.50, 3.25) use `02` Up/Down
+or `08` chart+buttons crop. Category list may swap in Predict / Perps / Combos /
+Leaderboard to match the real product. App icon = blue tile, white mark
+(`assets/icon-blue.svg`), confirmed against JT's home-screen icon.
