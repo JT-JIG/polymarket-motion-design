@@ -120,3 +120,26 @@ never hero the "Verify your identity" card.
    no teal/mint/purple; no avatar, Verify card, ChatGPT, browser chrome, or
    taskbar in any frame; no ghosting/double exposure; mark undistorted and
    official; first/last frames loop cleanly. Report any check you could not do.
+
+## CORRECTION — true reference beat map (Dec 17, 2026, frame-verified)
+The earlier beat map was wrong. This section GOVERNS. Match the reference
+order/composition exactly, Polymarket brand/copy only:
+0.00 mark alone centre on Poly Blue gradient · 0.25 white crosshair, black
+mark centre-right, tiny labels above · 0.50 BLACK horizontal word row, tiny
+lowercase: politics · sports · crypto · [white/blue mark] · culture ·
+weather · world · 0.75 white hairline grid, black mark centre-right ·
+1.00 category list on Poly Blue (locked list, logo line middle) ·
+1.25 white grid repeat · 1.50 category list repeat, shifted left ·
+1.75 icon trio (wallet/chart/app tile) in frosted pill on blue gradient ·
+2.00 black word row repeat · 2.25 PHONE first appears here: phone centred
+on black showing Polymarket app/markets screen (use 01-markets-home large) ·
+2.75 white crosshair repeat · 3.00 huge cropped POLY/market outline type on
+near-black, blue mark centre · 3.25 chat/search pill "Ask anything…" ·
+3.50 dusk skyline, white mark beacon on tallest tower · 4.00 mark alone on
+blue gradient, hold · 4.50 phone splash edge-cropped, mark + "Trade on
+anything." · 4.75 app-icon spec card · 5.25 category list hold on blue ·
+5.75–7.00 black, small white glowing mark centre, hold, loop.
+NO pill row. NO probability card in the montage (YES/NO only inside captured
+app UI texture). NO phone before 2.25. Elements are SMALL and precise with
+huge negative space, exactly like the reference — do not scale up.
+Gate 1 redo: 0.00–2.00 above + 0.75s end hold = 2.75s proof + contact sheet.
