@@ -66,3 +66,11 @@ State the true source resolution; label any upscale as an upscale.
 
 Take your time. Quality over speed. A short praise word is not approval —
 only JT's explicit sign-off closes a gate.
+
+## App material (added Dec 17, 2026)
+JT supplied an app recording. Cleaned clips/stills are in `assets/app-clips/`
+and `assets/app-stills/` (see BRIEF.md for the index). The raw recording is not
+in the repo — do not ask for it. Phone beats must play `01-markets-home` /
+`02-btc-up-or-down` LARGE and readable inside the phone frame. Probability
+beats use `02` Up/Down or the chart+Buy Yes/No crop from `08` (never hero that
+market's title/photo). App-icon beats use `assets/icon-blue.svg`.
