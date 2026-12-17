@@ -95,3 +95,28 @@ the phone, not as tiny inserts. Probability beats (1.50, 3.25) use `02` Up/Down
 or `08` chart+buttons crop. Category list may swap in Predict / Perps / Combos /
 Leaderboard to match the real product. App icon = blue tile, white mark
 (`assets/icon-blue.svg`), confirmed against JT's home-screen icon.
+
+### Desktop recording material (supplied by JT via Drive, Dec 17, 2026)
+Raw recording: 168.1s, 2560×1360/60fps, Polymarket desktop (polymarket.us).
+Raw file is NOT in this repo (it opens on a ChatGPT tab — excluded entirely).
+Cleaned clips/stills `09`–`16` in `assets/app-clips/` + `assets/app-stills/`
+(crop 2560×1134 from y=140 scaled to 1920×850: browser chrome/address bar and
+taskbar removed; account avatar + notification bell masked white; Deposit
+button kept; no username, balance or wallet visible; Amount fields read $0).
+
+- `09-desktop-live` — Live markets list + trade panel
+- `10-desktop-crypto` — Crypto: BTC Up or Down 1h/5m cards, Up 59% / Down 42%
+- `11-desktop-commodities` — Commodities, CRYPTO & COMMODITIES banner, Gold/Silver
+- `12-desktop-politics` — Politics event cards
+- `13-desktop-weather` — Weather markets
+- `14-desktop-culture` — Culture markets
+- `15-desktop-market-chart` — Australia vs. New Zealand chart + TRADE ON EVERYTHING app banner
+- `16-desktop-gpu-chart` — GPUs pricier by June '27 chart
+
+Use in beats: desktop clips are the wide/product-surface option — category
+beats (Politics/Weather/Culture/Crypto/Commodities) can cut to the matching
+desktop page full-frame or in a browser frame; chart beats can use `15`/`16`
+chart crops. Do NOT hero the "Verify your identity" card in `15`/`16` — crop
+to chart + TRADE ON EVERYTHING banner. Real market titles/percentages in these
+clips are captured UI, not claims — keep them as texture, never as the locked
+YES 65¢/NO 35¢ probability motif.
