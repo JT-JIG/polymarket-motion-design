@@ -27,7 +27,7 @@ The splash starts at 0.000 s. Frame numbers start at zero. Blue fill and number 
 
 ## Picture and audio checks
 
-The 1280×720 preview contains 210 frames at 30 fps, exactly 7.00 seconds. The design canvas is 1920×1080. The locked mark and name have bounds [645, 474, 1275, 606) and center (960, 540). Measured on the decoded last frame with all RGB channels above 128, the bounds excluding glow are [430, 316, 850, 404) and center (640, 360). The name is revealed through a mask. No motto appears in the ending.
+The 1280×720 preview contains 210 frames at 30 fps, exactly 7.00 seconds. The design canvas is 1920×1080. The ending uses assets/logo-white.svg as one fixed 620 px wide asset centered at (960, 540). The 450 ms cubic ease-out mask starts at the mark edge on frame 173. The official gap, baseline and cap height are intrinsic to the SVG. Final decoded bounds excluding glow at RGB values above 128 are [433, 323, 847, 397), centered at (640, 360). No motto appears. All 173 preceding frames and the complete compressed audio stream match the previous preview.
 
 Each frame belongs to a single composition. All 210 decoded frames were compared to the single-scene renders. No double exposures were found. The four frames in review/ghost-check.png are 0.0, 1.1, 2.1 and 5.3 seconds. The desktop and verification card are absent. The ticker uses the supplied copy and fixed example prices, with no network feed.
 
